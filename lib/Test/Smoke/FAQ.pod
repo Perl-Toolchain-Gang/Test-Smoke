@@ -185,7 +185,7 @@ This script copies the report and the logfile to a configurable place.
 
 This script prints a little status report for a smoke configuration:
 
-    $ ./smokestatus.pl -c smoke58x
+    $ ./tssmokestatus.pl -c smoke58x
     Checking status for configuration 'smoke58x' (5.8.x)
       Change number 21537 started on Sun Oct 26 06:30:39 2003.
         4 out of 10 configurations finished in 3 hours 6 minutes.
@@ -253,7 +253,7 @@ Test::Smoke distribution.
 Now you need to configure Test::Smoke by running F<tsconfigsmoke.pl> in
 your configs directory (optionally specifying a prefix).
 
-    $ perl bin/configsmoke.pl -c testpatch
+    $ perl bin/tsconfigsmoke.pl -c testpatch
 
 You should be careful with the e-mail options and make sure you
 do not send the results to either <smokers-reports@perl.org> or
@@ -275,7 +275,7 @@ is passed if no B<-pN> option was specified.
     $ ./testpatch.sh --pfile mypatch.inc
  
 You can also configure Test::Smoke to always use a
-patches-to-apply-file during F<configsmoke.pl>.
+patches-to-apply-file during F<tsconfigsmoke.pl>.
 
 =back
 

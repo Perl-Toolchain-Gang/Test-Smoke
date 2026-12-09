@@ -36,7 +36,7 @@ tssmokestatus.pl - Check the status of a running smoke
 
 =head1 SYNOPSIS
 
-    $ ./smokestatus.pl -c [smokecurrent_config]
+    $ ./tssmokestatus.pl -c [smokecurrent_config]
 
 =head1 OPTIONS
 
@@ -51,8 +51,8 @@ tssmokestatus.pl - Check the status of a running smoke
 
     -c | --config <configfile> Use the settings from the configfile
 
-F<smokestatus.pl> uses the configuration file created by
-F<configsmoke.pl>.
+F<tssmokestatus.pl> uses the configuration file created by
+F<tsconfigsmoke.pl>.
 
 =item * B<Output options>
 
